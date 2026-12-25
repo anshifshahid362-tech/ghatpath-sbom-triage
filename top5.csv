@@ -1,0 +1,6 @@
+program,part,now,update_to,who,priority,until
+booking-web,kav-parse,2.4.0-rc.2,2.4.0,Web team,P1,2026-11-09
+booking-web,pex-auth,4.1.0,4.1.2,Web team,P1,2026-12-08
+booking-web,bha-crypt,0.3.6,1.0.0,Web team,P1,2026-12-08
+booking-web,gol-queue,2.4.0,2.4.1,Web team,P2,2026-09-01
+booking-web,nar-auth,0.6.0,1.2.2,Web team,P2,2026-09-24

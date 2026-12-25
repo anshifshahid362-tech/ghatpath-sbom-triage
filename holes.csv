@@ -1,0 +1,42 @@
+app,part,version,warning,fixed,exploited,exposure,team
+booking-web,pex-auth,4.1.0,OPA-2026-0116,4.1.2,yes,internet,Web team
+booking-web,kav-parse,2.4.0-rc.2,OPA-2026-0102,2.4.0,yes,internet,Web team
+booking-web,bha-crypt,0.3.6,OPA-2026-0546,1.0.0,yes,internet,Web team
+booking-web,sab-socket,6.2.0,OPA-2026-0118,6.2.3,no,internet,Web team
+booking-web,cor-tmpl,2.0.1,OPA-2026-0500,no fix listed,no,internet,Web team
+booking-web,lum-sanitize,1.4.2,OPA-2026-0109,1.5.0-beta.1,no,internet,Web team
+booking-web,bha-hub,6.1.0,OPA-2026-0414,6.1.2,no,internet,Web team
+booking-web,nar-auth,0.6.0,OPA-2026-0418,1.2.2,no,internet,Web team
+booking-web,mel-fmt,v1.9.4,OPA-2026-0103,1.10.0,no,internet,Web team
+booking-web,yam-form,2.0.0,OPA-2026-0448,2.1.1,no,internet,Web team
+booking-web,osh-cors,2.0.7,OPA-2026-0530,no fix listed,no,internet,Web team
+booking-web,gol-queue,2.4.0,OPA-2026-0498,2.4.1,no,internet,Web team
+booking-web,cor-md,3.1.0,OPA-2026-0472,no fix listed,no,internet,Web team
+booking-web,tal-fmt,3.1.0,OPA-2026-0455,no fix listed,no,internet,Web team
+booking-web,nim-img,2.0.4,OPA-2026-0114,2.0.6,no,internet,Web team
+booking-web,tup-jwt,1.8.2,OPA-2026-0105,1.8.3,no,internet,Web team
+booking-web,bha-time,0.6.3,OPA-2026-0433,0.6.4,no,internet,Web team
+booking-web,bha-time,0.6.3,OPA-2026-0458,0.7.0,no,internet,Web team
+booking-web,kel-log,3.3.0,OPA-2026-0113,3.3.2,no,internet,Web team
+booking-web,fen-xml,0.9.1,OPA-2026-0110,0.9.3,no,internet,Web team
+booking-web,tup-jwt,2.2.0,OPA-2026-0105,2.2.1,no,internet,Web team
+booking-web,kel-log,3.3.0,OPA-2026-0113,3.3.2,no,internet,Web team
+booking-web,bha-pdf,4.0.1,OPA-2026-0533,4.1.0-rc.1,no,internet,Web team
+booking-web,ira-crypt,3.2.6,OPA-2026-0404,4.0.0-beta.1,no,internet,Web team
+booking-web,pol-upload,2.2.0,OPA-2026-0107,2.3.1,no,internet,Web team
+booking-web,jum-cors,1.2.1,OPA-2026-0519,1.2.3,no,internet,Web team
+booking-web,dap-json,3.5.3,OPA-2026-0486,no fix listed,no,internet,Web team
+booking-web,mun-form,4.1.0,OPA-2026-0460,4.1.1,no,internet,Web team
+booking-api,simdiff,0.13.3,OPA-2026-0571,0.14,no,internet,Platform team
+booking-api,halparse,4.6.1,OPA-2026-0635,4.9.1,no,internet,Platform team
+booking-api,halparse,4.6.1,OPA-2026-0620,no fix listed,no,internet,Platform team
+booking-api,kav-pdf,3.1rc1,OPA-2026-0203,3.1,no,internet,Platform team
+booking-api,Dapparse,0.2.5,OPA-2026-0582,0.2.6,no,internet,Platform team
+booking-api,dhoretry,0.12.post1,OPA-2026-0578,0.12.1,no,internet,Platform team
+booking-api,dap-md,0.2.1,OPA-2026-0619,0.4.1,no,internet,Platform team
+booking-api,Tal_Sms,4.12.4,OPA-2026-0565,no fix listed,no,internet,Platform team
+booking-api,dhohttp,1.5.1,OPA-2026-0609,1.5.4,no,internet,Platform team
+booking-api,daplog,0.10,OPA-2026-0622,no fix listed,no,internet,Platform team
+booking-api,daplog,0.10,OPA-2026-0641,0.10.1.post1,no,internet,Platform team
+booking-api,bha-http,3.3.2,OPA-2026-0600,no fix listed,no,internet,Platform team
+booking-api,nar-mail,1.6.1,OPA-2026-0598,1.6.2,no,internet,Platform team
